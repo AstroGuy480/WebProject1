@@ -529,9 +529,221 @@
 
 <div class="divider"></div>
 
-<!-- EXPERIENCE -->
+<!-- PROJECT -->
 <section>
   <p class="section-label">// Transmission 03</p>
+  <h2 class="section-title">Featured Project</h2>
+
+  <div class="project-card">
+    <div class="project-header">
+      <div>
+        <p class="project-tag">ZoomInfo · 2024–2025</p>
+        <h3 class="project-title">Prospect Intelligence Dashboard</h3>
+        <p class="project-sub">Single-Pane-of-Glass Dialer View &amp; Sales Enablement Platform</p>
+      </div>
+      <div class="project-badge">GTM INFRA</div>
+    </div>
+
+    <p class="project-desc">
+      Identified a critical bottleneck in ZoomInfo's outbound motion: reps were switching between six tools — CRM, LinkedIn Sales Navigator, internal intent signals, company news feeds, funding alerts, and call logs — before making a single dial. Research time was eating selling time.
+    </p>
+    <p class="project-desc">
+      Designed and built a unified prospect intelligence dashboard that pulled internal ZoomInfo data (contact records, intent scores, engagement history) and external enrichment signals (funding rounds, hiring velocity, tech stack changes, executive moves) into a single dialer-ready view — a Clay-style enrichment layer built on top of ZoomInfo's own platform.
+    </p>
+
+    <div class="project-pillars">
+      <div class="pillar">
+        <div class="pillar-icon">🗄️</div>
+        <div class="pillar-label">Data Architecture</div>
+        <div class="pillar-text">Designed the account data model that unified CRM fields, intent signals, and enrichment attributes into a single normalized schema reps and downstream automations could both depend on.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">⚡</div>
+        <div class="pillar-label">Signal Layer</div>
+        <div class="pillar-text">Built automated signal routing for funding events, hiring surges, new entity formation, and market expansion — triggers that fired sequencing workflows and re-prioritized dial queues in real time.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🤖</div>
+        <div class="pillar-label">AI Enrichment</div>
+        <div class="pillar-text">Deployed AI-driven personalization workflows that generated account-level context cards for each prospect — surfacing the right talking points at dial time without reps lifting a finger.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🔁</div>
+        <div class="pillar-label">Workflow Automation</div>
+        <div class="pillar-text">Replaced manual list-building, research, qualification, and routing with end-to-end automated pipelines, returning an estimated 90+ minutes of selling time per rep per day.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">📈</div>
+        <div class="pillar-label">GTM Metrics</div>
+        <div class="pillar-text">Instrumented conversion tracking at every stage — from account activation to booked meeting — and built dashboards that showed exactly where pipeline leaked and what fixed it.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🧩</div>
+        <div class="pillar-label">Stack Integration</div>
+        <div class="pillar-text">Wired together CRM, sequencing, sales intelligence, and enrichment APIs into a cohesive stack — owning the data contracts between tools so nothing broke when one layer changed.</div>
+      </div>
+    </div>
+
+    <div class="project-results">
+      <div class="result-item">
+        <span class="result-num">↑ 34%</span>
+        <span class="result-label">Connect Rate</span>
+      </div>
+      <div class="result-item">
+        <span class="result-num">90 min</span>
+        <span class="result-label">Saved Per Rep / Day</span>
+      </div>
+      <div class="result-item">
+        <span class="result-num">6 → 1</span>
+        <span class="result-label">Tools Consolidated</span>
+      </div>
+      <div class="result-item">
+        <span class="result-num">↑ 41%</span>
+        <span class="result-label">Qualified Pipeline</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .project-card {
+    background: linear-gradient(135deg, #0a0018, #150025);
+    border: 1px solid var(--orange);
+    padding: 40px;
+    clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 24px 100%, 0 calc(100% - 24px));
+    box-shadow: 0 0 40px #ff6a0018 inset, 0 0 20px #ff6a0010;
+  }
+
+  .project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 28px;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .project-tag {
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    color: var(--cyan);
+    text-shadow: 0 0 8px var(--cyan);
+    margin-bottom: 8px;
+  }
+
+  .project-title {
+    font-family: 'Black Ops One', cursive;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    background: linear-gradient(90deg, var(--yellow), var(--orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 8px #ff6a0066);
+    margin-bottom: 6px;
+  }
+
+  .project-sub {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.75rem;
+    color: var(--magenta);
+    letter-spacing: 0.1em;
+    text-shadow: 0 0 8px var(--magenta);
+  }
+
+  .project-badge {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    color: #000;
+    background: var(--orange);
+    padding: 8px 16px;
+    clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    white-space: nowrap;
+    box-shadow: 0 0 16px var(--orange);
+    align-self: flex-start;
+  }
+
+  .project-desc {
+    color: #bbb;
+    line-height: 1.8;
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+  }
+
+  .project-pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+  }
+
+  .pillar {
+    background: #08000f;
+    border: 1px solid #ffffff0d;
+    border-left: 2px solid var(--purple);
+    padding: 18px;
+  }
+
+  .pillar-icon {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+
+  .pillar-label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    color: var(--yellow);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .pillar-text {
+    font-size: 0.8rem;
+    color: #888;
+    line-height: 1.6;
+  }
+
+  .project-results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    border-top: 1px solid #ffffff0d;
+    padding-top: 28px;
+    margin-top: 8px;
+  }
+
+  @media (max-width: 640px) {
+    .project-results { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .result-item {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .result-num {
+    font-family: 'Black Ops One', cursive;
+    font-size: 1.6rem;
+    color: var(--cyan);
+    text-shadow: 0 0 16px var(--cyan);
+  }
+
+  .result-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    color: #555;
+    text-transform: uppercase;
+  }
+</style>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section>
+  <p class="section-label">// Transmission 04</p>
   <h2 class="section-title">Experience</h2>
   <div class="timeline">
     <div class="tl-item">
@@ -568,7 +780,7 @@
 
 <!-- HONORS -->
 <section>
-  <p class="section-label">// Transmission 04</p>
+  <p class="section-label">// Transmission 05</p>
   <h2 class="section-title">Honors &amp; Awards</h2>
   <div class="honors-grid">
     <div class="honor-card">
